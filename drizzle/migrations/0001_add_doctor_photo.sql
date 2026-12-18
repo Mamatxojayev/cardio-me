@@ -1,0 +1,1 @@
+ALTER TABLE public.doctors ADD COLUMN photo_url text NOT NULL DEFAULT '';

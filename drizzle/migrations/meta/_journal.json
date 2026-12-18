@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797613966888,
+      "tag": "0000_create_cardio_med_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797614629766,
+      "tag": "0001_add_doctor_photo",
+      "breakpoints": true
+    }
+  ]
+}
